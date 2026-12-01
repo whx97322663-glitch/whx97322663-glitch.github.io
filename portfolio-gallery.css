@@ -1,0 +1,39 @@
+#image-dialog .dialog-image {
+  overflow: auto;
+  max-height: 70vh;
+  max-height: 70dvh;
+  overscroll-behavior: contain;
+}
+
+#image-dialog .dialog-image img {
+  display: block;
+  height: auto;
+}
+
+#image-dialog .dialog-zoom {
+  position: absolute;
+  top: 5px;
+  left: 10px;
+}
+
+#image-dialog :is(.dialog-close, .dialog-zoom) {
+  top: 5px;
+  min-height: 44px;
+  padding: 6px 12px;
+  color: #fff;
+  background: var(--ink);
+  border: 1px solid #777;
+  font-size: 12px;
+}
+
+#image-dialog .dialog-image[data-zoomed] img {
+  width: auto;
+  max-width: none;
+  max-height: none;
+}
+
+#image-dialog .dialog-image:focus-visible,
+#image-dialog button:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: -2px;
+}

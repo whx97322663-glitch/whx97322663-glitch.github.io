@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="常州工学院产品设计专业毕业生。以三维建模探索产品形态，以图像与版式表达设计想法。"><meta name="theme-color" content="#252622"><title>产品设计与视觉表达 — 翁海旭</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://whx97322663-glitch.github.io/"><meta property="og:title" content="产品设计与视觉表达 — 翁海旭"><meta property="og:description" content="常州工学院产品设计专业毕业生。以三维建模探索产品形态，以图像与版式表达设计想法。"><meta property="og:type" content="website"><meta property="og:url" content="https://whx97322663-glitch.github.io/"><link rel="stylesheet" href="/_astro/Base.BLZxcgM2.css"><link rel="stylesheet" href="/portfolio-motion.css?v=editorial"><link rel="stylesheet" href="/portfolio-layout.css?v=opening"></head><body class="dark">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="常州工学院产品设计专业毕业生。以三维建模探索产品形态，以图像与版式表达设计想法。"><meta name="theme-color" content="#252622"><title>产品设计与视觉表达 — 翁海旭</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://whx97322663-glitch.github.io/"><meta property="og:title" content="产品设计与视觉表达 — 翁海旭"><meta property="og:description" content="常州工学院产品设计专业毕业生。以三维建模探索产品形态，以图像与版式表达设计想法。"><meta property="og:type" content="website"><meta property="og:url" content="https://whx97322663-glitch.github.io/"><link rel="stylesheet" href="/_astro/Base.BLZxcgM2.css"><link rel="stylesheet" href="/portfolio-motion.css?v=editorial"><link rel="stylesheet" href="/portfolio-layout.css?v=responsive"></head><body class="dark">
 <div class="opening-curtain" aria-hidden="true" hidden>
   <span class="opening-mark mark">w<span>.</span></span>
 </div>
@@ -6,7 +6,7 @@
 (() => {
   const curtain = document.querySelector(".opening-curtain");
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  if (motion.matches || location.hash) return;
+  if (motion.matches || location.hash || matchMedia("(max-width: 700px)").matches) return;
 
   try {
     const key = "weng-portfolio-opening";
@@ -18,7 +18,7 @@
 
   const listeners = new AbortController();
   const options = { signal: listeners.signal, passive: true };
-  const timeout = setTimeout(close, 1450);
+  const timeout = setTimeout(close, 760);
 
   function close() {
     curtain.hidden = true;
@@ -58,8 +58,10 @@
     </div>
     <figure class="case-media feature-art">
       <div class="feature-crop">
-        <img src="/media/page-15.webp" alt="户外场景中的便携式芯片冰箱，展示拉杆、轮组与辅助台面"
-          width="1600" height="900" loading="lazy" decoding="async">
+        <img src="/media/cooler-feature.webp"
+          srcset="/media/cooler-feature-360.webp 360w, /media/cooler-feature.webp 600w"
+          sizes="(max-width: 700px) calc(100vw - 36px), 44vw" alt="户外场景中的便携式芯片冰箱，展示拉杆、轮组与辅助台面"
+          width="600" height="610" loading="lazy" decoding="async">
       </div>
     </figure>
   </section>
@@ -71,7 +73,8 @@
     <article class="project-card practice-card">
       <a class="project-link" href="/product-showcase/">
         <div class="card-image">
-          <img src="/media/aerin-x1-cover.jpg" width="1120" height="630" loading="lazy" decoding="async" alt="深色背景中的 AERIN 驭风 X1 电吹风机渲染图">
+          <img src="/media/aerin-x1-cover-768.webp" srcset="/media/aerin-x1-cover-480.webp 480w, /media/aerin-x1-cover-768.webp 768w, /media/aerin-x1-cover-1120.webp 1120w"
+            sizes="(max-width: 700px) calc(100vw - 36px), (max-width: 1300px) 55vw, 800px" width="1120" height="630" loading="lazy" decoding="async" alt="深色背景中的 AERIN 驭风 X1 电吹风机渲染图">
         </div>
         <div class="practice-copy">
           <p class="editorial-label">产品展示网页</p>
@@ -85,7 +88,8 @@
     <article class="project-card practice-card practice-reversed">
       <a class="project-link" href="/cgxi-g12/?v=2396d7e#sec-gallery">
         <div class="card-image">
-          <img src="/media/cgxi-g12-cover.jpg" width="1120" height="625" loading="lazy" decoding="async" alt="带绿色关节灯环的 CGXi G12 协作机器人主视觉">
+          <img src="/media/cgxi-g12-cover-768.webp" srcset="/media/cgxi-g12-cover-480.webp 480w, /media/cgxi-g12-cover-768.webp 768w, /media/cgxi-g12-cover-1120.webp 1120w"
+            sizes="(max-width: 700px) calc(100vw - 36px), (max-width: 1300px) 55vw, 800px" width="1120" height="625" loading="lazy" decoding="async" alt="带绿色关节灯环的 CGXi G12 协作机器人主视觉">
         </div>
         <div class="practice-copy">
           <p class="editorial-label">产品视觉与动效</p>
